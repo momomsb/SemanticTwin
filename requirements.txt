@@ -1,0 +1,26 @@
+# Données et calcul
+pandas
+numpy
+scikit-learn
+xgboost
+rapidfuzz
+joblib
+
+# Visualisation
+matplotlib
+seaborn
+
+# Deep learning / Transformers
+torch
+transformers
+datasets
+accelerate
+sentence-transformers
+
+# API
+fastapi
+uvicorn[standard]
+pydantic
+
+# Notebooks
+jupyter
