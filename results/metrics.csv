@@ -1,4 +1,4 @@
-modele,accuracy,precision,recall,f1,roc_auc,temps_ms
-TF-IDF + features + XGBoost,0.7812,0.7013,0.7095,0.7054,0.8685,14.8072
-BERT bi-encodeur,0.8456,0.7713,0.8269,0.7982,0.9209,41.7287
-BERT cross-encodeur,0.8764,0.8161,0.8589,0.837,0.9474,11.6271
+modele,accuracy,precision,recall,f1,roc_auc,temps_ms,taille_mo
+BERT cross-encodeur,0.8776,0.8135,0.8673,0.8395,0.9475,188.04,438.7
+BERT bi-encodeur,0.8474,0.7717,0.8332,0.8013,0.9205,265.79,438.7
+TF-IDF + features + XGBoost,0.7852,0.71,0.7069,0.7085,0.8694,26.13,27.6
