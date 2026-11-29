@@ -1,0 +1,25 @@
+# Environnement virtuel Python
+.venv/
+
+# Données : train.csv (~50 Mo) et splits générés par notebooks/01_eda.ipynb
+data/*.csv
+
+# Modèles entraînés (trop lourds pour Git : model.safetensors ~440 Mo)
+models/
+
+# Checkpoints d'entraînement et archives téléchargées depuis Colab / Kaggle
+checkpoints/
+*.zip
+
+# Fichiers temporaires Python et Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Variables d'environnement / secrets (ex. HF_TOKEN)
+.env
+
+# Fichiers système
+Thumbs.db
+desktop.ini
+.DS_Store
