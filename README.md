@@ -212,4 +212,34 @@ Les chiffres ci-dessous proviennent de `results/comparaison.md`. La comparaison 
 
 Dans ces mesures, le cross-encodeur obtient le meilleur F1 et le meilleur ROC-AUC ; la baseline est la plus rapide et la plus légère. Les temps sont mesurés sur CPU, avec des prédictions une par une, et ne garantissent pas la même latence sur une autre machine.
 
-Les figures et leur interprétation sont disponibles dans [results/](results/) et [results/comparaison.md](results/comparaison.md).
+### Comparaison des modèles
+
+Les graphiques suivants comparent les métriques, les courbes ROC et le compromis entre F1 et temps de prédiction.
+
+![Comparaison des métriques des trois modèles](results/figures/comparaison_metriques.png)
+
+![Courbes ROC des trois modèles](results/figures/comparaison_courbes_roc.png)
+
+![F1 en fonction du temps de prédiction](results/figures/comparaison_f1_temps.png)
+
+### Résultats par modèle
+
+**Baseline TF-IDF + features + XGBoost**
+
+![Matrice de confusion de la baseline](results/figures/baseline_matrice_confusion.png)
+
+![Importance des features de la baseline](results/figures/baseline_importance_features.png)
+
+**BERT bi-encodeur**
+
+![Matrice de confusion du bi-encodeur](results/figures/bi_encoder_matrice_confusion.png)
+
+![Distribution des similarités cosinus du bi-encodeur](results/figures/bi_encoder_histogramme_cosinus.png)
+
+**BERT cross-encodeur**
+
+![Matrice de confusion du cross-encodeur](results/figures/cross_encoder_matrice_confusion.png)
+
+![Courbes de loss du cross-encodeur](results/figures/cross_encoder_courbes_loss.png)
+
+Les figures sont également disponibles dans [results/figures/](results/figures/) et leur interprétation détaillée dans [results/comparaison.md](results/comparaison.md).
