@@ -14,5 +14,5 @@ Temps : moyenne sur 200 paires, prédiction une par une (batch de 1), sur CPU
 
 Figures (dossier `figures/`) :
 - `comparaison_metriques.png` : accuracy, F1 et ROC-AUC par modèle ;
-- `comparaison_courbes_roc.png` : courbes ROC superposées ;
+- `comparaison_courbes_roc.png` : courbes ROC superposées pour les modeles ;
 - `comparaison_f1_temps.png` : F1 en fonction du temps de prédiction.

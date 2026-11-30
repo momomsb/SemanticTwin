@@ -1,6 +1,6 @@
 """Chargement des 3 modèles et prédiction pour une paire de questions.
 
-Le Predictor est créé UNE seule fois au démarrage de l'API (voir app/main.py) :
+Le Predictor est créé une seule fois au démarrage de l'API (voir app/main.py) :
 les modèles restent ensuite en mémoire, sur CPU, en mode évaluation.
 
 Chaque modèle reproduit exactement le calcul fait dans son notebook :
